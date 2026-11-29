@@ -1,1 +1,1 @@
-{"versionCode": 65, "versionName": "0.9.43", "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.43/Padu-v0.9.43.apk", "changelog": "Audit data: sync tak lagi lapor hasil basi, antrean admin aman dari hapus saat gagal, token SSO diperbarui otomatis, presensi tak hilang sesudah edit, setoran anti ganda (kunci_klien). Scan QR dihapus, Sync jadi aksi di bar bawah.", "force": false}
+{"versionCode":66,"versionName":"0.9.44","apkUrl":"https://github.com/bg-dw/padu-releases/releases/download/v0.9.44/Padu-v0.9.44.apk"}
