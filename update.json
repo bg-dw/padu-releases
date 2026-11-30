@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.45",
-  "versionCode": 67,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.45/Padu-v0.9.45.apk",
-  "changelog": "Dialog update: rincian update bisa di-scroll, progress bar tetap terlihat."
+  "versionName": "0.9.46",
+  "versionCode": 68,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.46/Padu-v0.9.46.apk",
+  "changelog": "Mirror roster dibaca dari sumber e-presensi (ganti SUN)."
 }
