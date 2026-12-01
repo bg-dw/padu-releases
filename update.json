@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.48",
-  "versionCode": 70,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.48/Padu-v0.9.48.apk",
-  "changelog": "LWW lanjutan presensi dua arah (hash mencakup diubah_pada; status Diganti jadi terminal) + perbaikan tes masterdata."
+  "versionName": "0.9.49",
+  "versionCode": 71,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.49/Padu-v0.9.49.apk",
+  "changelog": "Sinkron 2 arah Surat (buat/sunting/hapus/ajukan terbit + persetujuan kepsek/Plt di HP) + sinkron 2 arah Tabungan + antrean E-Arsip + default status presensi Alpa."
 }
