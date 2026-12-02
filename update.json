@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.53",
-  "versionCode": 75,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.53/Padu-v0.9.53.apk",
-  "changelog": "Tabungan: daftar siswa sama dengan Data Master. Beranda: grid 3 kolom. Tema: kartu frosted di terang, gelap netral."
+  "versionName": "0.9.54",
+  "versionCode": 76,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.54/Padu-v0.9.54.apk",
+  "changelog": "Perbaiki navbar + tile grid yang hilang di Android 8: squircle kustom diganti sudut membulat biasa."
 }
