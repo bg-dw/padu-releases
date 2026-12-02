@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.55",
-  "versionCode": 77,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.55/Padu-v0.9.55.apk",
-  "changelog": "Latar seluruh Padu disamakan dengan halaman login (cahaya biru + ungu kabur), kartu jadi efek kaca."
+  "versionName": "0.9.56",
+  "versionCode": 78,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.56/Padu-v0.9.56.apk",
+  "changelog": "Samakan latar semua halaman dengan LatarPadu (notifikasi, akun, log, dan semua side app tidak lagi flat)."
 }
