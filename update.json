@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.49",
-  "versionCode": 71,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.49/Padu-v0.9.49.apk",
-  "changelog": "Sinkron 2 arah Surat (buat/sunting/hapus/ajukan terbit + persetujuan kepsek/Plt di HP) + sinkron 2 arah Tabungan + antrean E-Arsip + default status presensi Alpa."
+  "versionName": "0.9.50",
+  "versionCode": 72,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.50/Padu-v0.9.50.apk",
+  "changelog": "Perbaiki crash saat sinkron (migrasi database Surat) — galat sinkron Surat kini dilaporkan gagal, bukan crash."
 }
