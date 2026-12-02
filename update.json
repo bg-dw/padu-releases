@@ -1,6 +1,5 @@
 {
-  "versionName": "0.9.50",
-  "versionCode": 72,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.50/Padu-v0.9.50.apk",
-  "changelog": "Perbaiki crash saat sinkron (migrasi database Surat) — galat sinkron Surat kini dilaporkan gagal, bukan crash."
+  "version": "0.9.51",
+  "versionCode": 73,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.51/Padu-v0.9.51.apk"
 }
