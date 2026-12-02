@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.54",
-  "versionCode": 76,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.54/Padu-v0.9.54.apk",
-  "changelog": "Perbaiki navbar + tile grid yang hilang di Android 8: squircle kustom diganti sudut membulat biasa."
+  "versionName": "0.9.55",
+  "versionCode": 77,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.55/Padu-v0.9.55.apk",
+  "changelog": "Latar seluruh Padu disamakan dengan halaman login (cahaya biru + ungu kabur), kartu jadi efek kaca."
 }
