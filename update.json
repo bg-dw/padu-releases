@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.57",
-  "versionCode": 79,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.57/Padu-v0.9.57.apk",
-  "changelog": "Hilangkan toast saat sinkron; font Poppins di seluruh aplikasi."
+  "versionName": "0.9.58",
+  "versionCode": 80,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.58/Padu-v0.9.58.apk",
+  "changelog": "Hilangkan sisa toast sinkron; nama layanan biasa; Admin Panel jadi tile terakhir di grid Layanan."
 }
