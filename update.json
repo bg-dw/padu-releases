@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.62",
-  "versionCode": 84,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.62/Padu-v0.9.62.apk",
-  "changelog": "Lingkaran nomor urut di depan semua nama; bagikan Data Master sebagai Excel (.xlsx) atau CSV."
+  "versionName": "0.9.63",
+  "versionCode": 85,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.63/Padu-v0.9.63.apk",
+  "changelog": "Label rombel lengkap (I-A, II-A) di ekspor Data Master."
 }
