@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.59",
-  "versionCode": 81,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.59/Padu-v0.9.59.apk",
-  "changelog": "Kartu Ringkasan hari ini di Beranda; navbar Admin Panel; ketuk navbar selalu tampilkan halamannya; nama satu baris; status presensi satu huruf; dropdown satu baris + sudut membulat."
+  "versionName": "0.9.60",
+  "versionCode": 82,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.60/Padu-v0.9.60.apk",
+  "changelog": "Presensi dari laptop dulu (mirror cadangan); daftar surat web di HP; periode dari SSO; header modul dihapus; modal konfirmasi sinkron; form membulat; Admin Panel langsung ke Manajemen Pengguna."
 }
