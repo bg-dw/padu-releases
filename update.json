@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.60",
-  "versionCode": 82,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.60/Padu-v0.9.60.apk",
-  "changelog": "Presensi dari laptop dulu (mirror cadangan); daftar surat web di HP; periode dari SSO; header modul dihapus; modal konfirmasi sinkron; form membulat; Admin Panel langsung ke Manajemen Pengguna."
+  "versionName": "0.9.61",
+  "versionCode": 83,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.61/Padu-v0.9.61.apk",
+  "changelog": "Nomor mirror kosong tidak lagi menggagalkan tahap Surat; daftar E-Arsip + warga Tabungan ditarik laptop dulu, mirror SSO cadangan."
 }
