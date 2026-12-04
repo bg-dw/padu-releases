@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.61",
-  "versionCode": 83,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.61/Padu-v0.9.61.apk",
-  "changelog": "Nomor mirror kosong tidak lagi menggagalkan tahap Surat; daftar E-Arsip + warga Tabungan ditarik laptop dulu, mirror SSO cadangan."
+  "versionName": "0.9.62",
+  "versionCode": 84,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.62/Padu-v0.9.62.apk",
+  "changelog": "Lingkaran nomor urut di depan semua nama; bagikan Data Master sebagai Excel (.xlsx) atau CSV."
 }
