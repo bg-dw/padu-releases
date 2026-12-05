@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.63",
-  "versionCode": 85,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.63/Padu-v0.9.63.apk",
-  "changelog": "Label rombel lengkap (I-A, II-A) di ekspor Data Master."
+  "versionName": "0.9.64",
+  "versionCode": 86,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.64/Padu-v0.9.64.apk",
+  "changelog": "Token FCM dihapus saat keluar; tombol aksi kecil jadi ikon 48dp."
 }
