@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.67",
-  "versionCode": 89,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.67/Padu-v0.9.67.apk",
-  "changelog": "Batalkan floating button di halaman detail; splash screen; Detail Rekap presensi + PDF format SUN (A4); filter bulan + tahun di tab Rekap; modal konfirmasi sebelum unduh/bagikan PDF rekap."
+  "versionName": "0.9.68",
+  "versionCode": 90,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.68/Padu-v0.9.68.apk",
+  "changelog": "Detail Rekap: hapus Atur libur, garis tabel diperbaiki, unduh PDF diperbaiki, modal cetak pilih hari aktif + tanggal cetak, hari libur + hari aktif dari SSO."
 }
