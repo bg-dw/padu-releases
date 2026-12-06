@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.65",
-  "versionCode": 87,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.65/Padu-v0.9.65.apk",
-  "changelog": "Lazy load E-Arsip/Presensi/Surat/Tabungan; kop surat; penomoran per periode; perapian Admin Panel dan Data Master."
+  "versionName": "0.9.66",
+  "versionCode": 88,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.66/Padu-v0.9.66.apk",
+  "changelog": "Placeholder pencarian 1 baris; pagination dihapus (daftar tampil penuh); tombol aksi admin mengambang; detail surat satu kartu utuh; tombol detail surat di bawah; tombol detail mengambang + perbaikan gulir terpotong; update wajib (tanpa tombol Nanti, modal tidak bisa ditutup)."
 }
