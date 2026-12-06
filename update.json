@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.64",
-  "versionCode": 86,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.64/Padu-v0.9.64.apk",
-  "changelog": "Token FCM dihapus saat keluar; tombol aksi kecil jadi ikon 48dp."
+  "versionName": "0.9.65",
+  "versionCode": 87,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.65/Padu-v0.9.65.apk",
+  "changelog": "Lazy load E-Arsip/Presensi/Surat/Tabungan; kop surat; penomoran per periode; perapian Admin Panel dan Data Master."
 }
