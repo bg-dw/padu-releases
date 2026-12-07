@@ -1,6 +1,1 @@
-{
-  "versionName": "0.9.69",
-  "versionCode": 91,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.69/Padu-v0.9.69.apk",
-  "changelog": "Detail Rekap: NO/NAMA/L/P digabung dua baris, header kanan jadi REKAP. Tambah presensi Massal (satu kelas/seluruh siswa, maks 30 hari). Tombol floating Admin Panel jadi lingkaran."
-}
+{"versionName":"0.9.70","versionCode":92,"apkUrl":"https://github.com/bg-dw/padu-releases/releases/download/v0.9.70/Padu-v0.9.70.apk","changelog":"Tambah presensi, Detail Surat, L/P, unduhan Download publik, hapus otomatis APK, Surat (nomor form + Pratinjau/A4-F4 + Rekap), Data Master bagikan per tab + Bagikan floating, label Tendik jadi GTK."}
