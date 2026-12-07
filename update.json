@@ -1,6 +1,6 @@
 {
-  "versionName": "0.9.68",
-  "versionCode": 90,
-  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.68/Padu-v0.9.68.apk",
-  "changelog": "Detail Rekap: hapus Atur libur, garis tabel diperbaiki, unduh PDF diperbaiki, modal cetak pilih hari aktif + tanggal cetak, hari libur + hari aktif dari SSO."
+  "versionName": "0.9.69",
+  "versionCode": 91,
+  "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.69/Padu-v0.9.69.apk",
+  "changelog": "Detail Rekap: NO/NAMA/L/P digabung dua baris, header kanan jadi REKAP. Tambah presensi Massal (satu kelas/seluruh siswa, maks 30 hari). Tombol floating Admin Panel jadi lingkaran."
 }
