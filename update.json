@@ -1,1 +1,1 @@
-{"versionName": "0.9.72", "versionCode": 94, "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.72/Padu-v0.9.72.apk", "changelog": "Satu Sync kuras antrean presensi sampai habis. Perbaikan payload nama Data Master (nama guru/siswa kini bertahan melewati sinkron)."}
+{"versionName": "0.9.73", "versionCode": 95, "apkUrl": "https://github.com/bg-dw/padu-releases/releases/download/v0.9.73/Padu-v0.9.73.apk", "changelog": "Cetak + pratinjau Rekap/Detail Rekap presensi. Perbaikan PDF Detail Rekap: kolom hari libur digabung satu blok, ruang tanda tangan."}
